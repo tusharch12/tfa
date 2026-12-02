@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Activities, Zones &amp; Community Gallery — The Fitness Arena (TFA)</title>
+  <meta name="description" content="Explore all training zones, playable gym reels, member challenges, facility architecture, and community events at The Fitness Arena (TFA) Kalwar Road &amp; Niwaru Road, Jaipur." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "on-surface": "#191c1d",
+            "tertiary-fixed": "#e0e3e5",
+            "on-primary-container": "#fff6f5",
+            "surface-container-lowest": "#ffffff",
+            "surface-bright": "#f8f9fa",
+            "on-tertiary": "#ffffff",
+            "surface-tint": "#bf0715",
+            "surface-container": "#edeeef",
+            "error": "#ba1a1a",
+            "surface-container-high": "#e7e8e9",
+            "on-surface-variant": "#5c403c",
+            "on-primary": "#ffffff",
+            "primary-fixed-dim": "#ffb4ab",
+            "primary-fixed": "#ffdad6",
+            "outline": "#916f6b",
+            "tertiary": "#565a5b",
+            "inverse-on-surface": "#f0f1f2",
+            "surface-variant": "#e1e3e4",
+            "on-secondary": "#ffffff",
+            "surface": "#f8f9fa",
+            "inverse-surface": "#2e3132",
+            "primary-container": "#dc2626",
+            "background": "#f8f9fa",
+            "surface-container-highest": "#e1e3e4",
+            "surface-container-low": "#f3f4f5",
+            "secondary": "#575e70",
+            "primary": "#b70011",
+            "outline-variant": "#e6bdb8",
+            "on-background": "#191c1d"
+          },
+          fontFamily: {
+            "title-md": ["Plus Jakarta Sans", "sans-serif"],
+            "label-lg": ["Plus Jakarta Sans", "sans-serif"],
+            "label-sm": ["Space Grotesk", "sans-serif"],
+            "body-lg": ["Plus Jakarta Sans", "sans-serif"],
+            "headline-md": ["Space Grotesk", "sans-serif"],
+            "label-md": ["Plus Jakarta Sans", "sans-serif"],
+            "headline-sm": ["Space Grotesk", "sans-serif"],
+            "body-md": ["Plus Jakarta Sans", "sans-serif"],
+            "title-lg": ["Plus Jakarta Sans", "sans-serif"],
+            "headline-lg": ["Space Grotesk", "sans-serif"],
+            "body-sm": ["Plus Jakarta Sans", "sans-serif"],
+            "display-mobile": ["Space Grotesk", "sans-serif"],
+            "headline-lg-mobile": ["Space Grotesk", "sans-serif"],
+            "display": ["Space Grotesk", "sans-serif"]
+          },
+          fontSize: {
+            "title-md": ["16px", { "lineHeight": "22px", "fontWeight": "600" }],
+            "label-lg": ["14px", { "lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+            "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.08em", "fontWeight": "700" }],
+            "body-lg": ["16px", { "lineHeight": "26px", "fontWeight": "400" }],
+            "headline-md": ["28px", { "lineHeight": "34px", "letterSpacing": "-0.015em", "fontWeight": "600" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "headline-sm": ["20px", { "lineHeight": "26px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "body-md": ["14px", { "lineHeight": "22px", "fontWeight": "400" }],
+            "title-lg": ["18px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+            "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }],
+            "display-mobile": ["38px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "headline-lg-mobile": ["30px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "display": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.03em", "fontWeight": "700" }]
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { overscroll-behavior: none; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md antialiased selection:bg-primary-container selection:text-on-primary-container">
+
+  <!-- UNIFIED STICKY HEADER -->
+  <header class="sticky top-0 z-50 w-full bg-surface-container-lowest/90 backdrop-blur-md border-b border-surface-variant">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-3 group shrink-0">
+        <img src="assets/images/logo-tfa-the-fitness-arena.jpg" alt="TFA — The Fitness Arena Logo" class="w-10 h-10 rounded-full object-cover shadow-sm border border-surface-variant" />
+        <div class="flex flex-col">
+          <span class="font-headline-sm text-headline-sm text-on-surface tracking-tight group-hover:text-primary-container transition-colors leading-tight">
+            The Fitness Arena
+          </span>
+          <span class="font-label-sm text-label-sm uppercase tracking-widest text-primary hidden sm:block">
+            Kalwar Rd &amp; Niwaru Rd
+          </span>
+        </div>
+      </a>
+
+      <nav aria-label="Main Navigation" class="hidden md:flex items-center gap-7">
+        <a href="index.html" class="font-label-lg text-label-lg text-tertiary hover:text-on-surface transition-colors py-1">Home</a>
+        <a href="index.html#programs" class="font-label-lg text-label-lg text-tertiary hover:text-on-surface transition-colors py-1">Programs</a>
+        <a href="index.html#coaches" class="font-label-lg text-label-lg text-tertiary hover:text-on-surface transition-colors py-1">Coaches</a>
+        <a href="activities.html" aria-current="page" class="font-label-lg text-label-lg text-primary-container font-bold py-1 border-b-2 border-primary-container">Activities &amp; Gallery</a>
+        <a href="index.html#membership" class="font-label-lg text-label-lg text-tertiary hover:text-on-surface transition-colors py-1">Membership</a>
+        <a href="index.html#visit" class="font-label-lg text-label-lg text-tertiary hover:text-on-surface transition-colors py-1">Visit</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="index.html#visit" class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary transition-colors shadow-sm">
+          Book Free Trial
+        </a>
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-lg border border-surface-variant bg-surface-container-lowest text-on-surface hover:bg-surface-container-low transition-colors">
+          <span id="mobile-menu-icon" class="material-symbols-outlined text-2xl">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-surface-variant bg-surface-container-lowest px-4 py-4 space-y-2 shadow-md">
+      <a href="index.html" class="block px-3 py-2.5 rounded-lg text-on-surface hover:bg-surface-container-low font-label-lg text-label-lg">Home</a>
+      <a href="index.html#programs" class="block px-3 py-2.5 rounded-lg text-on-surface hover:bg-surface-container-low font-label-lg text-label-lg">Programs</a>
+      <a href="index.html#coaches" class="block px-3 py-2.5 rounded-lg text-on-surface hover:bg-surface-container-low font-label-lg text-label-lg">Coaches</a>
+      <a href="activities.html" aria-current="page" class="block px-3 py-2.5 rounded-lg bg-primary-fixed/40 text-primary font-label-lg text-label-lg">Activities &amp; Gallery</a>
+      <a href="index.html#membership" class="block px-3 py-2.5 rounded-lg text-on-surface hover:bg-surface-container-low font-label-lg text-label-lg">Membership</a>
+      <a href="index.html#visit" class="block px-3 py-2.5 rounded-lg text-on-surface hover:bg-surface-container-low font-label-lg text-label-lg">Visit</a>
+      <a href="index.html#visit" class="mt-2 block w-full text-center px-5 py-3 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg">Book Free Trial</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- PAGE HEADER & FILTER TABS -->
+    <section class="w-full bg-surface-container-lowest border-b border-surface-variant py-8 sm:py-10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col gap-5">
+        <nav aria-label="Breadcrumb" class="flex items-center gap-1.5 text-secondary font-label-md text-label-md">
+          <a href="index.html" class="hover:text-primary transition-colors">Home</a>
+          <span class="material-symbols-outlined text-sm">chevron_right</span>
+          <span class="text-on-surface font-semibold">Activities &amp; Community Gallery</span>
+        </nav>
+
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+          <div class="max-w-3xl flex flex-col gap-2">
+            <div class="flex items-center gap-1.5 text-primary font-label-sm text-label-sm uppercase tracking-widest font-bold">
+              <span class="material-symbols-outlined text-base">local_fire_department</span>
+              <span>Jaipur Arena Culture</span>
+            </div>
+            <h1 class="font-display-mobile md:font-display text-display-mobile md:text-display text-on-surface tracking-tight">
+              Moments of Grit, Glory &amp; Celebration
+            </h1>
+            <p class="font-body-lg text-body-lg text-tertiary leading-relaxed pt-1">
+              Explore our six active training zones, uncut gym reels, member challenges, and community celebrations at TFA Kalwar Road &amp; Niwaru Road.
+            </p>
+          </div>
+
+          <div class="flex items-center gap-3 shrink-0">
+            <div class="bg-surface-container-low px-5 py-3 rounded-xl border border-surface-variant flex flex-col">
+              <span class="font-headline-md text-headline-md font-bold text-on-surface">6 Zones</span>
+              <span class="font-label-sm text-label-sm uppercase tracking-wider text-tertiary">Active Training Bays</span>
+            </div>
+            <div class="bg-surface-container-low px-5 py-3 rounded-xl border border-surface-variant flex flex-col">
+              <span class="font-headline-md text-headline-md font-bold text-primary-container">3 Reels</span>
+              <span class="font-label-sm text-label-sm uppercase tracking-wider text-tertiary">Uncut Arena Footage</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Working Interactive Filter Tabs -->
+        <div id="gallery-filters" role="group" aria-label="Filter gallery sections" class="flex items-center gap-2 overflow-x-auto pt-2 pb-1">
+          <button type="button" data-filter="all" aria-pressed="true" class="filter-btn px-4 py-2 rounded-full font-label-md text-label-md transition-all shadow-sm shrink-0 bg-on-surface text-surface">
+            All Moments
+          </button>
+          <button type="button" data-filter="zones" aria-pressed="false" class="filter-btn px-4 py-2 rounded-full bg-surface-container text-secondary hover:text-on-surface font-label-md text-label-md transition-all shrink-0">
+            Training Zones
+          </button>
+          <button type="button" data-filter="challenges" aria-pressed="false" class="filter-btn px-4 py-2 rounded-full bg-surface-container text-secondary hover:text-on-surface font-label-md text-label-md transition-all shrink-0">
+            Challenges &amp; Winners
+          </button>
+          <button type="button" data-filter="facility" aria-pressed="false" class="filter-btn px-4 py-2 rounded-full bg-surface-container text-secondary hover:text-on-surface font-label-md text-label-md transition-all shrink-0">
+            Facility &amp; Vibe
+          </button>
+          <button type="button" data-filter="events" aria-pressed="false" class="filter-btn px-4 py-2 rounded-full bg-surface-container text-secondary hover:text-on-surface font-label-md text-label-md transition-all shrink-0">
+            Events &amp; Culture
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1. HALL OF FAME / CHALLENGES & REWARDS -->
+    <section id="hall-of-fame" data-category="challenges" class="w-full py-12 lg:py-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6">
+        <div class="flex flex-col gap-1.5 mb-8">
+          <span class="font-label-sm text-label-sm uppercase tracking-widest text-primary-container font-bold">Hall of Fame &amp; Rewards</span>
+          <h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface tracking-tight">
+            Core Memories, Prizes &amp; Member Milestones
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+          <!-- Main Large Highlight Card -->
+          <div class="lg:col-span-7 bg-surface-container-lowest rounded-xl border border-surface-variant overflow-hidden shadow-sm flex flex-col justify-between group">
+            <div class="relative w-full aspect-[4/3] sm:aspect-[16/10] overflow-hidden bg-surface-container">
+              <img src="assets/images/celebration-confetti-motorcycle.webp" alt="Confetti celebration beside the custom Royal Enfield motorcycle and scratch prize box at TFA" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" loading="lazy" />
+              <div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/80 via-transparent to-transparent"></div>
+              <div class="absolute top-4 left-4 flex flex-wrap items-center gap-2">
+                <span class="px-3 py-1 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm uppercase font-bold tracking-wider flex items-center gap-1 shadow-md">
+                  <span class="material-symbols-outlined text-sm">emoji_events</span>
+                  Milestone Celebration
+                </span>
+                <span class="px-3 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-on-surface font-label-sm text-label-sm font-semibold">
+                  TFA Arena
+                </span>
+              </div>
+              <div class="absolute bottom-4 left-4 right-4 text-white">
+                <span class="font-label-sm text-label-sm uppercase tracking-wider text-primary-fixed-dim font-bold">Grand Giveaway Energy</span>
+                <h3 class="font-headline-md text-headline-md font-bold tracking-tight text-white mt-1">
+                  Confetti &amp; Custom Royal Enfield Celebrations
+                </h3>
+              </div>
+            </div>
+            <div class="p-6 flex flex-col justify-between flex-grow gap-4">
+              <p class="font-body-md text-body-md text-tertiary leading-relaxed">
+                Confetti cannons, scratch-box reveals, and the whole arena cheering around our custom-painted Royal Enfield. At TFA, showing up consistently turns into moments you never forget.
+              </p>
+              <div class="flex items-center justify-between pt-3 border-t border-surface-variant text-tertiary font-label-sm text-label-sm">
+                <span class="flex items-center gap-1"><span class="material-symbols-outlined text-base text-primary-container">groups</span> Full Community Turnout</span>
+                <span class="flex items-center gap-1"><span class="material-symbols-outlined text-base text-primary-container">celebration</span> Live Studio Reveal</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Side Stack Cards -->
+          <div class="lg:col-span-5 flex flex-col gap-6">
+            <div id="live-challenges" class="bg-surface-container-lowest rounded-xl border border-surface-variant overflow-hidden shadow-sm flex flex-col sm:flex-row group">
+              <div class="sm:w-5/12 relative aspect-square sm:aspect-auto overflow-hidden bg-surface-container">
+                <img src="assets/frames/website-selected/women-squat-challenge-00m28s.jpg" alt="Women performing synchronized bodyweight squats during the TFA studio competition" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+              </div>
+              <div class="sm:w-7/12 p-5 flex flex-col justify-between gap-3">
+                <div>
+                  <span class="font-label-sm text-label-sm uppercase text-primary-container font-bold tracking-wider">Women's Division</span>
+                  <h3 class="font-title-lg text-title-lg font-bold text-on-surface mt-1">
+                    Synchronized Squat Showdown
+                  </h3>
+                  <p class="font-body-sm text-body-sm text-tertiary mt-1.5 leading-relaxed">
+                    Six women holding synchronized squats in front of the Hanuman mural while trainers count reps and cheer them on.
+                  </p>
+                </div>
+                <div class="flex items-center gap-1.5 text-primary-container font-label-sm text-label-sm font-semibold">
+                  <span class="material-symbols-outlined text-sm">timer</span>
+                  <span>Watch competition reel below</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-surface-container-lowest rounded-xl border border-surface-variant overflow-hidden shadow-sm flex flex-col sm:flex-row group">
+              <div class="sm:w-5/12 relative aspect-square sm:aspect-auto overflow-hidden bg-surface-container">
+                <img src="assets/frames/website-selected/competition-prize-handover-00m50s.jpg" alt="Push-up competition winner receiving TFA prize jar from coach in front of TFA backdrop" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+              </div>
+              <div class="sm:w-7/12 p-5 flex flex-col justify-between gap-3">
+                <div>
+                  <span class="font-label-sm text-label-sm uppercase text-primary-container font-bold tracking-wider">Winner Spotlight</span>
+                  <h3 class="font-title-lg text-title-lg font-bold text-on-surface mt-1">
+                    Push-Up Finals &amp; Prize Handover
+                  </h3>
+                  <p class="font-body-sm text-body-sm text-tertiary mt-1.5 leading-relaxed">
+                    After an intense push-up showdown, winners take home TFA supplement jars, mugs, and studio recognition.
+                  </p>
+                </div>
+                <div class="flex items-center gap-1.5 text-tertiary font-label-sm text-label-sm">
+                  <span class="material-symbols-outlined text-sm text-primary-container">verified</span>
+                  <span>Verified Studio Competition</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ACTIVITIES & TRAINING ZONES GALLERY -->
+    <section id="activities-zones-gallery" data-category="zones" class="w-full py-12 lg:py-16 bg-surface-container-low border-y border-surface-variant">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+          <div class="max-w-3xl flex flex-col gap-1.5">
+            <div class="flex items-center gap-1.5 text-primary-container font-label-sm text-label-sm uppercase tracking-widest font-bold">
+              <span class="material-symbols-outlined text-base">exercise</span>
+              <span>Specialized Training Bays</span>
+            </div>
+            <h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface tracking-tight">
+              Activities &amp; Training Zones
+            </h2>
+            <p class="font-body-md text-body-md text-tertiary leading-relaxed">
+              Every frame below is clipped directly from training sessions inside TFA—from Jerai Fitness spin bikes to Invincible heavy bags and athletic squad conditioning.
+            </p>
+          </div>
+          <span class="px-4 py-1.5 rounded-full bg-surface-container-lowest border border-surface-variant text-on-surface font-label-sm text-label-sm font-semibold flex items-center gap-1.5 shrink-0">
+            <span class="material-symbols-outlined text-sm text-primary-container">grid_view</span>
+            6 Training Highlights
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Zone 1 -->
+          <div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm flex flex-col group hover:-translate-y-1 transition-all duration-300 border border-surface-variant">
+            <div class="relative w-full aspect-[4/3] overflow-hidden bg-surface-container">
+              <img src="assets/frames/frame-zone-spin-cycling.jpg" alt="Jerai Fitness spin bikes and rowing machine inside the LED-lit cycling studio" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out" loading="lazy" />
+              <div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/75 via-transparent to-transparent"></div>
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm uppercase font-bold tracking-wider">Spin &amp; Cardio</span>
+              <div class="absolute bottom-3 left-3 right-3 text-white">
+                <h3 class="font-title-lg text-title-lg font-bold">Endurance Spin &amp; Rowing Zone</h3>
+              </div>
+            </div>
+            <div class="p-5 flex flex-col justify-between flex-grow gap-3">
+              <p class="font-body-md text-body-md text-tertiary leading-relaxed">
+                Dedicated spin bike deck and rowing station set on a raised LED-lit platform for high-cadence cardio conditioning.
+              </p>
+              <div class="pt-3 border-t border-surface-variant flex items-center justify-between font-label-sm text-label-sm text-tertiary">
+                <span>Jerai Fitness Fleet</span>
+                <span class="text-primary-container font-semibold">Spin &amp; Row</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Zone 2 -->
+          <div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm flex flex-col group hover:-translate-y-1 transition-all duration-300 border border-surface-variant">
+            <div class="relative w-full aspect-[4/3] overflow-hidden bg-surface-container">
+              <img src="assets/frames/frame-zone-boxing-heavy-bags.jpg" alt="Three hanging Invincible heavy punching bags beside green turf and plyo boxes" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out" loading="lazy" />
+              <div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/75 via-transparent to-transparent"></div>
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-surface-container-lowest/90 text-on-surface font-label-sm text-label-sm uppercase font-bold tracking-wider">Heavy Bags</span>
+              <div class="absolute bottom-3 left-3 right-3 text-white">
+                <h3 class="font-title-lg text-title-lg font-bold">Invincible Heavy Bag Rig</h3>
+              </div>
+            </div>
+            <div class="p-5 flex flex-col justify-between flex-grow gap-3">
+              <p class="font-body-md text-body-md text-tertiary leading-relaxed">
+                Three chain-suspended Invincible heavy bags over rubberized shock flooring next to green turf and Cougar plyo boxes.
+              </p>
+              <div class="pt-3 border-t border-surface-variant flex items-center justify-between font-label-sm text-label-sm text-tertiary">
+                <span>Strike &amp; Core Power</span>
+                <span class="text-on-surface font-semibold">3 Heavy Bags</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Zone 3 -->
+          <div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm flex flex-col group hover:-translate-y-1 transition-all duration-300 border border-surface-variant">
+            <div class="relative w-full aspect-[4/3] overflow-hidden bg-surface-container">
+              <img src="assets/frames/frame-zone-group-studio-squats.jpg" alt="Members performing synchronized bodyweight squats in the mirrored wooden-floor studio" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out" loading="lazy" />
+              <div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/75 via-transparent to-transparent"></div>
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm uppercase font-bold tracking-wider">Group Studio</span>
+              <div class="absolute bottom-3 left-3 right-3 text-white">
+                <h3 class="font-title-lg text-title-lg font-bold">Synchronized Group Conditioning</h3>
+              </div>
+            </div>
+            <div class="p-5 flex flex-col justify-between flex-grow gap-3">
+              <p class="font-body-md text-body-md text-tertiary leading-relaxed">
+                Wooden-floored mirrored studio for Zumba, squats, core circuits, planks, leg raises, and guided mobility stretches.
+              </p>
+              <div class="pt-3 border-t border-surface-variant flex items-center justify-between font-label-sm text-label-sm text-tertiary">
+                <span>All Fitness Levels</span>
+                <span class="text-primary-container font-semibold">Zumba &amp; Core</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Zone 4 -->
+          <div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm flex flex-col group hover:-translate-y-1 transition-all duration-300 border border-surface-variant">
+            <div class="relative w-full aspect-[4/3] overflow-hidden bg-surface-container">
+              <img src="assets/frames/frame-zone-cardio-treadmills.jpg" alt="Row of commercial treadmills and ellipticals in the bright cardio bay" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out" loading="lazy" />
+              <div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/75 via-transparent to-transparent"></div>
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-surface-container-lowest/90 text-on-surface font-label-sm text-label-sm uppercase font-bold tracking-wider">Cardio Deck</span>
+              <div class="absolute bottom-3 left-3 right-3 text-white">
+                <h3 class="font-title-lg text-title-lg font-bold">Treadmills &amp; Elliptical Bay</h3>
+              </div>
+            </div>
+            <div class="p-5 flex flex-col justify-between flex-grow gap-3">
+              <p class="font-body-md text-body-md text-tertiary leading-relaxed">
+                Commercial treadmills and cross-trainers beneath bright LED grid lighting for warm-ups, steady-state runs, and intervals.
+              </p>
+              <div class="pt-3 border-t border-surface-variant flex items-center justify-between font-label-sm text-label-sm text-tertiary">
+                <span>Aerobic Conditioning</span>
+                <span class="text-on-surface font-semibold">Jerai Cardio</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Zone 5 -->
+          <div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm flex flex-col group hover:-translate-y-1 transition-all duration-300 border border-surface-variant">
+            <div class="relative w-full aspect-[4/3] overflow-hidden bg-surface-container">
+              <img src="assets/frames/frame-zone-boxing-two-athletes.jpg" alt="Two athletes training simultaneously on Invincible heavy punching bags" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out" loading="lazy" />
+              <div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/75 via-transparent to-transparent"></div>
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm uppercase font-bold tracking-wider">Combat Drills</span>
+              <div class="absolute bottom-3 left-3 right-3 text-white">
+                <h3 class="font-title-lg text-title-lg font-bold">Partner Bag Rounds</h3>
+              </div>
+            </div>
+            <div class="p-5 flex flex-col justify-between flex-grow gap-3">
+              <p class="font-body-md text-body-md text-tertiary leading-relaxed">
+                Train alongside teammates on heavy bag rounds, combining glove work with turf conditioning and dumbbell circuits.
+              </p>
+              <div class="pt-3 border-t border-surface-variant flex items-center justify-between font-label-sm text-label-sm text-tertiary">
+                <span>High-Output Rounds</span>
+                <span class="text-primary-container font-semibold">Turf + Bags</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Zone 6 -->
+          <div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm flex flex-col group hover:-translate-y-1 transition-all duration-300 border border-surface-variant">
+            <div class="relative w-full aspect-[4/3] overflow-hidden bg-surface-container">
+              <img src="assets/frames/website-selected/box-cricket-batting-action-00m16s.jpg" alt="TFA trainer and members playing morning outdoor box cricket on artificial turf" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out" loading="lazy" />
+              <div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/75 via-transparent to-transparent"></div>
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-surface-container-lowest/90 text-on-surface font-label-sm text-label-sm uppercase font-bold tracking-wider">Sports &amp; Recreation</span>
+              <div class="absolute bottom-3 left-3 right-3 text-white">
+                <h3 class="font-title-lg text-title-lg font-bold">Outdoor Box Cricket &amp; Turf</h3>
+              </div>
+            </div>
+            <div class="p-5 flex flex-col justify-between flex-grow gap-3">
+              <p class="font-body-md text-body-md text-tertiary leading-relaxed">
+                Morning outdoor box cricket tournaments bringing TFA members and trainers together on green turf beyond the gym floor.
+              </p>
+              <div class="pt-3 border-t border-surface-variant flex items-center justify-between font-label-sm text-label-sm text-tertiary">
+                <span>Community Sports</span>
+                <span class="text-on-surface font-semibold">Turf Cricket</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. ARENA IN MOTION (PLAYABLE VIDEO REELS) -->
+    <section id="arena-in-motion" data-category="zones challenges facility" class="w-full py-12 lg:py-16 bg-surface-container-lowest border-b border-surface-variant">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+          <div class="max-w-2xl flex flex-col gap-1.5">
+            <div class="flex items-center gap-1.5 text-primary-container font-label-sm text-label-sm uppercase tracking-widest font-bold">
+              <span class="material-symbols-outlined text-base">play_circle</span>
+              <span>Real Studio Reels</span>
+            </div>
+            <h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface tracking-tight">
+              Arena in Motion: Watch the Atmosphere
+            </h2>
+            <p class="font-body-md text-body-md text-tertiary leading-relaxed">
+              Play the actual reels from our Instagram—training zones in action, our architectural LED lighting, and live squat challenges.
+            </p>
+          </div>
+          <span class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm font-semibold shrink-0">
+            <span class="material-symbols-outlined text-sm text-primary-container">videocam</span>
+            3 Playable Reels
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+          <!-- Reel 1: Vertical Training Montage (9:16) -->
+          <div class="bg-background rounded-xl overflow-hidden shadow-sm border border-surface-variant flex flex-col">
+            <div class="relative w-full aspect-[9/14] bg-inverse-surface overflow-hidden">
+              <video class="w-full h-full object-cover" controls playsinline preload="none" poster="assets/frames/frame-core-memory-unlocked-freeze.jpg">
+                <source src="assets/videos/reel-training-zones-montage.mp4" type="video/mp4" />
+                Your browser does not support the video tag.
+              </video>
+            </div>
+            <div class="p-5 flex flex-col justify-between flex-grow gap-2">
+              <div>
+                <span class="font-label-sm text-label-sm uppercase text-primary-container font-bold tracking-wider">9:16 Training Montage • 0:21</span>
+                <h3 class="font-title-lg text-title-lg font-bold text-on-surface mt-1">
+                  All 6 Indoor Zones in Action
+                </h3>
+                <p class="font-body-sm text-body-sm text-tertiary mt-1 leading-relaxed">
+                  Cardio deck, Invincible heavy bags, studio Cossack squats, Cougar plyo boxes, and the LED-lit spin room.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Reel 2: Push-Up & Squat Competition (Trimmed 0:25) -->
+          <div class="bg-background rounded-xl overflow-hidden shadow-sm border border-surface-variant flex flex-col">
+            <div class="relative w-full aspect-[9/14] bg-inverse-surface overflow-hidden">
+              <video class="w-full h-full object-cover" controls playsinline preload="none" poster="assets/frames/website-selected/pushup-challenge-group-00m09s.jpg">
+                <source src="assets/videos/reel-pushup-squat-competition-web.mp4" type="video/mp4" />
+                Your browser does not support the video tag.
+              </video>
+            </div>
+            <div class="p-5 flex flex-col justify-between flex-grow gap-2">
+              <div>
+                <span class="font-label-sm text-label-sm uppercase text-primary-container font-bold tracking-wider">9:16 Studio Challenge • 0:25</span>
+                <h3 class="font-title-lg text-title-lg font-bold text-on-surface mt-1">
+                  Men's Push-Up &amp; Women's Squat Showdown
+                </h3>
+                <p class="font-body-sm text-body-sm text-tertiary mt-1 leading-relaxed">
+                  Live group push-up &amp; squat heats supervised by TFA trainers in front of a packed community crowd.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Reel 3: Outdoor Box Cricket Tournament (Trimmed 0:22) -->
+          <div class="bg-background rounded-xl overflow-hidden shadow-sm border border-surface-variant flex flex-col">
+            <div class="relative w-full aspect-[9/14] bg-inverse-surface overflow-hidden">
+              <video class="w-full h-full object-cover" controls playsinline preload="none" poster="assets/frames/website-selected/box-cricket-trophy-celebration-00m25s.jpg">
+                <source src="assets/videos/reel-box-cricket-tournament-web.mp4" type="video/mp4" />
+                Your browser does not support the video tag.
+              </video>
+            </div>
+            <div class="p-5 flex flex-col justify-between flex-grow gap-2">
+              <div>
+                <span class="font-label-sm text-label-sm uppercase text-primary-container font-bold tracking-wider">9:16 Sports &amp; Recreation • 0:22</span>
+                <h3 class="font-title-lg text-title-lg font-bold text-on-surface mt-1">
+                  Morning Box Cricket Tournament
+                </h3>
+                <p class="font-body-sm text-body-sm text-tertiary mt-1 leading-relaxed">
+                  TFA members and trainers competing on outdoor turf—from big hits to the trophy celebration.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. CULTURE & EVENTS -->
+    <section id="culture-events" data-category="events" class="w-full py-12 lg:py-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6">
+        <div class="flex flex-col gap-1.5 mb-8">
+          <span class="font-label-sm text-label-sm uppercase tracking-widest text-primary-container font-bold">Culture &amp; Events</span>
+          <h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface tracking-tight">
+            Beyond the Iron: Hosted Nights &amp; Community Spirit
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div class="bg-surface-container-lowest rounded-xl border border-surface-variant overflow-hidden shadow-sm flex flex-col sm:flex-row group">
+            <div class="sm:w-5/12 relative aspect-square sm:aspect-auto overflow-hidden bg-surface-container">
+              <img src="assets/images/event-host-mic.webp" alt="Event host in white TFA polo holding microphone and cue sheet" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+            </div>
+            <div class="sm:w-7/12 p-6 flex flex-col justify-between gap-3">
+              <div>
+                <span class="font-label-sm text-label-sm uppercase text-primary-container font-bold">Live Studio Hosting</span>
+                <h3 class="font-title-lg text-title-lg font-bold text-on-surface mt-1">
+                  Host &amp; Emcee Arena Nights
+                </h3>
+                <p class="font-body-md text-body-md text-tertiary mt-2 leading-relaxed">
+                  Live hosted challenge nights, raffle announcements, and community celebrations inside the arena.
+                </p>
+              </div>
+              <div class="flex items-center gap-1.5 text-primary-container font-label-sm text-label-sm font-semibold">
+                <span class="material-symbols-outlined text-sm">mic</span>
+                <span>Live Event Energy</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-surface-container-lowest rounded-xl border border-surface-variant overflow-hidden shadow-sm flex flex-col sm:flex-row group">
+            <div class="sm:w-5/12 relative aspect-square sm:aspect-auto overflow-hidden bg-surface-container">
+              <img src="assets/frames/frame-squat-challenge-action.jpg" alt="Packed crowd watching members compete in a live squat challenge at TFA" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+            </div>
+            <div class="sm:w-7/12 p-6 flex flex-col justify-between gap-3">
+              <div>
+                <span class="font-label-sm text-label-sm uppercase text-primary-container font-bold">Crowd Energy</span>
+                <h3 class="font-title-lg text-title-lg font-bold text-on-surface mt-1">
+                  Community Challenge Nights
+                </h3>
+                <p class="font-body-md text-body-md text-tertiary mt-2 leading-relaxed">
+                  Members gathering around the 04 podium to cheer, record, and celebrate together during studio challenges.
+                </p>
+              </div>
+              <div class="flex items-center gap-1.5 text-tertiary font-label-sm text-label-sm">
+                <span class="material-symbols-outlined text-sm text-primary-container">favorite</span>
+                <span>Welcoming to All Levels</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. FACILITY ARCHITECTURE & LIGHTING -->
+    <section id="facility-tour" data-category="facility" class="w-full py-12 lg:py-16 bg-surface-container-low border-t border-surface-variant">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+          <div>
+            <span class="font-label-sm text-label-sm uppercase tracking-widest text-primary-container font-bold">Modern Interiors</span>
+            <h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface tracking-tight mt-1">
+              Built for Focus: Studio Lighting &amp; Architecture
+            </h2>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="px-3.5 py-1.5 rounded-full bg-surface-container-lowest border border-surface-variant text-on-surface font-label-sm text-label-sm font-semibold">
+              TFA Kalwar Road
+            </span>
+            <span class="px-3.5 py-1.5 rounded-full bg-surface-container-lowest border border-surface-variant text-on-surface font-label-sm text-label-sm font-semibold">
+              TFA Niwaru Road
+            </span>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+          <div class="md:col-span-12 bg-surface-container-lowest rounded-xl border border-surface-variant overflow-hidden shadow-sm group">
+            <div class="relative w-full aspect-[16/9] max-h-[440px] overflow-hidden bg-surface-container">
+              <img src="assets/frames/frame-facility-led-ceiling-wide.jpg" alt="Geometric recessed LED ceiling lighting and matte-black spotlight fixture at TFA" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-700 ease-out" loading="lazy" />
+              <div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/80 via-inverse-surface/20 to-transparent"></div>
+              <div class="absolute bottom-6 left-6 right-6 text-white max-w-xl">
+                <span class="px-2.5 py-0.5 rounded bg-primary-container text-white font-label-sm text-label-sm uppercase font-bold tracking-wider">Ceiling Design</span>
+                <h3 class="font-headline-md text-headline-md font-bold mt-2">Geometric Recessed LED Ceiling</h3>
+                <p class="font-body-md text-body-md text-surface-container-highest mt-1">
+                  Clean interlocking LED profile lighting paired with matte-black ceiling spotlights.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="md:col-span-6 bg-surface-container-lowest rounded-xl border border-surface-variant overflow-hidden shadow-sm group flex flex-col">
+            <div class="relative w-full aspect-[16/10] overflow-hidden bg-surface-container">
+              <img src="assets/frames/frame-facility-feature-wall-led.jpg" alt="Dark fluted marble feature wall and linear LED ceiling strips" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+            </div>
+            <div class="p-5">
+              <h4 class="font-title-lg text-title-lg font-bold text-on-surface">Dark Fluted Feature Wall &amp; Linear LEDs</h4>
+              <p class="font-body-md text-body-md text-tertiary mt-1">Tactile dark fluted wall finishes paired with crisp linear ceiling lighting.</p>
+            </div>
+          </div>
+
+          <div class="md:col-span-6 bg-surface-container-lowest rounded-xl border border-surface-variant overflow-hidden shadow-sm group flex flex-col">
+            <div class="relative w-full aspect-[16/10] overflow-hidden bg-surface-container">
+              <img src="assets/frames/frame-facility-led-ceiling-1.jpg" alt="Warm ceiling lighting with dark slatted architectural divider beam" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+            </div>
+            <div class="p-5">
+              <h4 class="font-title-lg text-title-lg font-bold text-on-surface">Slatted Architectural Ceiling Beam</h4>
+              <p class="font-body-md text-body-md text-tertiary mt-1">Warm-toned studio ceiling divided by a sleek dark slatted architectural beam.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. HIGH-IMPACT CTA BANNER -->
+    <section class="w-full py-14 bg-background">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6">
+        <div class="relative rounded-2xl overflow-hidden bg-inverse-surface text-surface-container-lowest p-8 md:p-12 shadow-lg">
+          <div class="relative z-10 flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+            <div class="max-w-2xl flex flex-col gap-3">
+              <div class="flex items-center gap-2 text-primary-fixed font-label-sm text-label-sm uppercase tracking-widest font-bold">
+                <span class="material-symbols-outlined text-base">celebration</span>
+                <span>Your Turn in the Arena</span>
+              </div>
+              <h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg font-bold text-white tracking-tight">
+                Be Part of the Next Core Memory
+              </h2>
+              <p class="font-body-lg text-body-lg text-surface-container-highest leading-relaxed">
+                Visit TFA Kalwar Road or Niwaru Road, meet our coaches, and book your trial session today.
+              </p>
+            </div>
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 shrink-0">
+              <a href="index.html#visit" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg font-bold transition-all shadow-md">
+                <span class="material-symbols-outlined text-lg">confirmation_number</span>
+                <span>Book Free Trial</span>
+              </a>
+              <a href="https://wa.me/918619862788" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-surface-container-lowest/10 hover:bg-surface-container-lowest/20 text-white font-label-lg text-label-lg font-semibold transition-all border border-white/20">
+                <span class="material-symbols-outlined text-lg">chat</span>
+                <span>Chat on WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- UNIFIED 4-COLUMN FOOTER -->
+  <footer class="w-full bg-surface-container-lowest border-t border-surface-variant pt-14 pb-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-10 border-b border-surface-variant">
+        <div class="flex flex-col gap-4">
+          <div class="flex items-center gap-3">
+            <img src="assets/images/logo-tfa-the-fitness-arena.jpg" alt="TFA Logo" class="w-9 h-9 rounded-full object-cover border border-surface-variant" />
+            <span class="font-headline-sm text-headline-sm font-bold text-on-surface">THE FITNESS ARENA</span>
+          </div>
+          <p class="font-body-md text-body-md text-tertiary leading-relaxed">
+            A community-driven fitness arena in Jaipur built for strength, functional conditioning, group classes, and unforgettable milestones.
+          </p>
+        </div>
+
+        <div class="flex flex-col gap-3">
+          <h4 class="font-label-sm text-label-sm uppercase text-primary-container tracking-widest">Navigation</h4>
+          <ul class="flex flex-col gap-2.5 font-body-md text-body-md">
+            <li><a href="index.html" class="text-tertiary hover:text-primary transition-colors">Home</a></li>
+            <li><a href="index.html#programs" class="text-tertiary hover:text-primary transition-colors">Core Programs</a></li>
+            <li><a href="index.html#coaches" class="text-tertiary hover:text-primary transition-colors">Community &amp; Coaches</a></li>
+            <li><a href="activities.html" class="text-tertiary hover:text-primary transition-colors">Activities &amp; Gallery</a></li>
+            <li><a href="index.html#membership" class="text-tertiary hover:text-primary transition-colors">Membership</a></li>
+          </ul>
+        </div>
+
+        <div class="flex flex-col gap-3">
+          <h4 class="font-label-sm text-label-sm uppercase text-primary-container tracking-widest">Jaipur Arenas</h4>
+          <div class="flex flex-col gap-3 font-body-md text-body-md text-tertiary">
+            <div>
+              <p class="font-title-md text-title-md text-on-surface">TFA Kalwar Road</p>
+              <p class="font-body-sm text-body-sm">3rd Floor, Kalwar Road, Jaipur, Rajasthan</p>
+            </div>
+            <div>
+              <p class="font-title-md text-title-md text-on-surface">TFA Niwaru Road</p>
+              <p class="font-body-sm text-body-sm">Niwaru Road, Jaipur, Rajasthan</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-3">
+          <h4 class="font-label-sm text-label-sm uppercase text-primary-container tracking-widest">Connect</h4>
+          <div class="flex flex-col gap-2.5 font-body-md text-body-md">
+            <a href="tel:+918619862788" class="flex items-center gap-2 text-tertiary hover:text-primary transition-colors">
+              <span class="material-symbols-outlined text-lg text-primary-container">call</span>+91 86198 62788
+            </a>
+            <a href="tel:+918239460797" class="flex items-center gap-2 text-tertiary hover:text-primary transition-colors">
+              <span class="material-symbols-outlined text-lg text-primary-container">call</span>+91 82394 60797
+            </a>
+            <a href="https://www.instagram.com/tfa2k23__kalwarroad/?hl=en" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 text-tertiary hover:text-primary transition-colors">
+              <span class="material-symbols-outlined text-lg text-primary-container">photo_camera</span>@tfa2k23__kalwarroad
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-tertiary font-body-sm text-body-sm">
+        <p>&copy; 2026 The Fitness Arena (TFA). All rights reserved.</p>
+        <p>Kalwar Road &amp; Niwaru Road, Jaipur</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/site.js"></script>
+</body>
+</html>
