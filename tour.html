@@ -85,19 +85,46 @@
     </div>
   </header>
 
-  <main class="max-w-7xl mx-auto px-4 sm:px-6 py-8 space-y-6">
-    <!-- Header & Camera Presets -->
-    <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4">
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 py-8 space-y-8">
+    <!-- PRIMARY FEATURED CARD: FULL DETAIL 3D TOUR -->
+    <section class="rounded-2xl bg-on-surface text-white p-6 sm:p-8 shadow-lg border border-white/10 relative overflow-hidden">
+      <div class="relative z-10 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+        <div class="max-w-2xl space-y-2.5">
+          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary-container text-on-primary text-xs font-bold uppercase tracking-wider">
+            <span class="material-symbols-outlined text-sm">3d_rotation</span>
+            Full Detail 3D Tour &bull; Live Layout
+          </span>
+          <h1 class="font-headline-md text-3xl sm:text-4xl font-bold tracking-tight text-white">
+            Explore TFA Kalwar Road in Full 3D Detail
+          </h1>
+          <p class="text-white/80 text-sm sm:text-base leading-relaxed">
+            Open our live, high-resolution 30m &times; 25m gym render on 3DGymPlanner to inspect every machine, functional turf lane, locker bank, and studio zone.
+          </p>
+        </div>
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 shrink-0">
+          <a href="https://3dgymplanner.com/l/rw1Ojf0dgg" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl bg-primary-container hover:bg-primary text-on-primary font-bold text-base shadow-md transition-all">
+            <span>View Full 3D Tour</span>
+            <span class="material-symbols-outlined text-xl">open_in_new</span>
+          </a>
+        </div>
+      </div>
+      <p class="relative z-10 text-[11px] text-white/60 mt-4">
+        Opens in a new tab on 3dgymplanner.com (interactive pan, zoom &amp; walkthrough).
+      </p>
+    </section>
+
+    <!-- SECONDARY: QUICK INTERACTIVE PREVIEW (IN-HOUSE WALK-MODE VIEWER) -->
+    <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 pt-2">
       <div>
         <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary-fixed text-primary text-xs font-bold uppercase tracking-wider mb-2">
           <span class="material-symbols-outlined text-sm">view_in_ar</span>
-          Interactive 30m × 25m Floor Plan
+          Quick Interactive Preview
         </span>
-        <h1 class="font-headline-md text-3xl sm:text-4xl font-bold tracking-tight text-on-surface">
-          Explore TFA Kalwar Road in 3D
-        </h1>
+        <h2 class="font-headline-md text-2xl sm:text-3xl font-bold tracking-tight text-on-surface">
+          In-Browser First-Person Walk &amp; Orbit Preview
+        </h2>
         <p class="text-tertiary text-sm mt-1">
-          Drag to orbit, scroll to zoom, right-click to pan, or click any equipment piece to inspect.
+          Drag to orbit, scroll to zoom, right-click to pan, or enter First-Person Walk mode to stroll the 30m &times; 25m floor.
         </p>
       </div>
 
