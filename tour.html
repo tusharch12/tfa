@@ -545,6 +545,106 @@
           }
           break;
         }
+        case "StaggeredLockers": {
+          const wL = item.w || 1.8;
+          const hL = item.h || 2.0;
+          const dL = item.d || 0.55;
+          const cabinet = new THREE.Mesh(new THREE.BoxGeometry(wL, hL, dL), steelMat);
+          cabinet.position.set(0, hL / 2, 0);
+          g.add(cabinet);
+          const doorMatA = new THREE.MeshStandardMaterial({ color: 0x262b33, metalness: 0.45, roughness: 0.4 });
+          const doorMatB = matteMat;
+          const cols = 4;
+          const rows = 4;
+          const cellW = (wL - 0.1) / cols;
+          const cellH = (hL - 0.16) / rows;
+          for (let c = 0; c < cols; c++) {
+            for (let r = 0; r < rows; r++) {
+              const offset = (c % 2 === 1 && r === 0) ? 0.04 : 0;
+              const door = new THREE.Mesh(
+                new THREE.BoxGeometry(cellW - 0.025, cellH - 0.025, 0.02),
+                (c + r) % 2 === 0 ? doorMatA : doorMatB
+              );
+              door.position.set(
+                -wL / 2 + 0.05 + cellW * (c + 0.5),
+                0.1 + cellH * (r + 0.5) + offset,
+                dL / 2 + 0.008
+              );
+              const handle = new THREE.Mesh(new THREE.BoxGeometry(0.015, 0.07, 0.015), chromeMat);
+              handle.position.set(door.position.x + cellW * 0.3, door.position.y, dL / 2 + 0.022);
+              g.add(door, handle);
+            }
+          }
+          break;
+        }
+        case "VerticalPlateStorage": {
+          const base = new THREE.Mesh(new THREE.BoxGeometry(0.72, 0.06, 0.72), steelMat);
+          base.position.set(0, 0.03, 0);
+          const post = new THREE.Mesh(new THREE.BoxGeometry(0.1, 1.4, 0.1), steelMat);
+          post.position.set(0, 0.73, 0);
+          g.add(base, post);
+          const pegHeights = [0.35, 0.78, 1.18];
+          const plateRadii = [0.22, 0.17, 0.13];
+          pegHeights.forEach((py, idx) => {
+            [-1, 1].forEach((dir) => {
+              const peg = new THREE.Mesh(new THREE.CylinderGeometry(0.022, 0.022, 0.28, 12), chromeMat);
+              peg.rotation.z = Math.PI / 2;
+              peg.position.set(dir * 0.18, py, 0);
+              g.add(peg);
+              const r = plateRadii[idx];
+              for (let p = 0; p < 2; p++) {
+                const plate = new THREE.Mesh(new THREE.CylinderGeometry(r, r, 0.042, 24), matteMat);
+                plate.rotation.z = Math.PI / 2;
+                plate.position.set(dir * (0.12 + p * 0.052), py, 0);
+                g.add(plate);
+              }
+            });
+          });
+          break;
+        }
+        case "YogaMat": {
+          const mw = item.w || 0.65;
+          const md = item.d || 1.8;
+          const mh = item.h || 0.025;
+          const matSurf = new THREE.MeshStandardMaterial({ color: 0x1f2a30, roughness: 0.85, metalness: 0.05 });
+          const flat = new THREE.Mesh(new THREE.BoxGeometry(mw, mh, md), matSurf);
+          flat.position.set(0, mh / 2, 0);
+          const roll = new THREE.Mesh(new THREE.CylinderGeometry(0.055, 0.055, mw, 16), matSurf);
+          roll.rotation.z = Math.PI / 2;
+          roll.position.set(0, 0.055, -md / 2 + 0.06);
+          g.add(flat, roll);
+          break;
+        }
+        case "SmallRack": {
+          const rw = item.w || 1.4;
+          const rh = item.h || 1.5;
+          const rd = item.d || 0.5;
+          const postCoords = [
+            [-rw / 2 + 0.03, -rd / 2 + 0.03],
+            [ rw / 2 - 0.03, -rd / 2 + 0.03],
+            [-rw / 2 + 0.03,  rd / 2 - 0.03],
+            [ rw / 2 - 0.03,  rd / 2 - 0.03],
+          ];
+          postCoords.forEach(([px, pz]) => {
+            const p = new THREE.Mesh(new THREE.BoxGeometry(0.045, rh, 0.045), steelMat);
+            p.position.set(px, rh / 2, pz);
+            g.add(p);
+          });
+          [0.18, 0.72, 1.26].forEach((sy) => {
+            const shelf = new THREE.Mesh(new THREE.BoxGeometry(rw - 0.02, 0.03, rd - 0.02), steelMat);
+            shelf.position.set(0, sy, 0);
+            const lip = new THREE.Mesh(new THREE.CylinderGeometry(0.012, 0.012, rw - 0.06, 8), chromeMat);
+            lip.rotation.z = Math.PI / 2;
+            lip.position.set(0, sy + 0.03, rd / 2 - 0.02);
+            g.add(shelf, lip);
+          });
+          for (let k = -2; k <= 2; k++) {
+            const kb = new THREE.Mesh(new THREE.SphereGeometry(0.075, 14, 14), matteMat);
+            kb.position.set(k * 0.24, 0.27, 0);
+            g.add(kb);
+          }
+          break;
+        }
         default: {
           const fallback = new THREE.Mesh(new THREE.BoxGeometry(item.w || 1.0, item.h || 1.2, item.d || 1.0), steelMat);
           fallback.position.set(0, (item.h || 1.2) / 2, 0);

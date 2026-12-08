@@ -30,7 +30,18 @@
 
     { "id": 28, "type": "BattleRopes", "position": [-1.5, 0, 6.5], "rotationY": 0 },
     { "id": 29, "type": "StabilityBall1", "position": [-9.25, 0, 10.686381640671057], "rotationY": 0, "w": 1, "d": 1, "h": 1, "color": "#36383d" },
-    { "id": 30, "type": "REPStandardDumbbellRack3Tier", "position": [-1.75, 0, 11.940011944797284], "rotationY": 0, "w": 1.895, "d": 0.886, "h": 1.479, "color": "#36383d" }
+    { "id": 30, "type": "REPStandardDumbbellRack3Tier", "position": [-1.75, 0, 11.940011944797284], "rotationY": 0, "w": 1.895, "d": 0.886, "h": 1.479, "color": "#36383d" },
+
+    { "id": 36, "type": "StaggeredLockers",     "position": [-8.0, 0, -11.9], "rotationY": 0, "w": 1.8, "d": 0.55, "h": 2.0 },
+    { "id": 37, "type": "StaggeredLockers",     "position": [-5.8, 0, -11.9], "rotationY": 0, "w": 1.8, "d": 0.55, "h": 2.0 },
+    { "id": 38, "type": "SmallRack",            "position": [-3.2, 0, -11.9], "rotationY": 0, "w": 1.4, "d": 0.5,  "h": 1.5 },
+    { "id": 39, "type": "VerticalPlateStorage", "position": [1.2,  0, 11.9],  "rotationY": 3.141592653589793, "w": 0.75, "d": 0.75, "h": 1.45 },
+
+    { "id": 40, "type": "YogaMat", "position": [7.2,  0, -7.5], "rotationY": 0, "w": 0.65, "d": 1.8, "h": 0.025 },
+    { "id": 41, "type": "YogaMat", "position": [8.6,  0, -7.5], "rotationY": 0, "w": 0.65, "d": 1.8, "h": 0.025 },
+    { "id": 42, "type": "YogaMat", "position": [10.0, 0, -7.5], "rotationY": 0, "w": 0.65, "d": 1.8, "h": 0.025 },
+    { "id": 43, "type": "YogaMat", "position": [11.4, 0, -7.5], "rotationY": 0, "w": 0.65, "d": 1.8, "h": 0.025 },
+    { "id": 44, "type": "YogaMat", "position": [12.8, 0, -7.5], "rotationY": 0, "w": 0.65, "d": 1.8, "h": 0.025 }
   ],
   "obstacles": [
     { "id": 1,    "type": "Pillar", "position": [-5.215336732437214,  0, 0.6657469986521951], "hw": 0.4, "hd": 0.4, "rotationY": 0 },
