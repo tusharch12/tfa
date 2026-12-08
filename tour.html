@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3D Virtual Gym Tour — The Fitness Arena (TFA)</title>
+  <meta name="description" content="Explore The Fitness Arena (TFA) Kalwar Road 30m x 25m gym floor in interactive 3D — Cardio Zone, Functional Turf, Spin Bikes, and Group Studio." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            "on-surface": "#191c1d",
+            "on-primary-container": "#fff6f5",
+            "surface-container-lowest": "#ffffff",
+            "surface-container": "#edeeef",
+            "on-primary": "#ffffff",
+            "primary-fixed": "#ffdad6",
+            "tertiary": "#565a5b",
+            "surface-variant": "#e1e3e4",
+            "surface": "#f8f9fa",
+            "primary-container": "#dc2626",
+            "background": "#f8f9fa",
+            "surface-container-low": "#f3f4f5",
+            "primary": "#b70011"
+          },
+          fontFamily: {
+            "body-md": ["Plus Jakarta Sans", "sans-serif"],
+            "label-lg": ["Plus Jakarta Sans", "sans-serif"],
+            "label-sm": ["Space Grotesk", "sans-serif"],
+            "headline-sm": ["Space Grotesk", "sans-serif"],
+            "headline-md": ["Space Grotesk", "sans-serif"]
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-background font-body-md text-on-surface antialiased">
+
+  <!-- UNIFIED STICKY HEADER -->
+  <header class="sticky top-0 z-50 w-full bg-surface-container-lowest/90 backdrop-blur-md border-b border-surface-variant">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-3 group shrink-0">
+        <img src="assets/images/logo-tfa-the-fitness-arena.jpg" alt="TFA — The Fitness Arena Logo" class="w-10 h-10 rounded-full object-cover shadow-sm border border-surface-variant" />
+        <div class="flex flex-col">
+          <span class="font-headline-sm text-lg font-bold text-on-surface group-hover:text-primary-container transition-colors leading-tight">
+            The Fitness Arena
+          </span>
+          <span class="font-label-sm text-[10px] uppercase tracking-widest text-primary hidden sm:block">
+            Kalwar Rd &amp; Niwaru Rd
+          </span>
+        </div>
+      </a>
+
+      <nav aria-label="Main Navigation" class="hidden md:flex items-center gap-7">
+        <a href="index.html" class="font-label-lg text-sm font-semibold text-tertiary hover:text-on-surface transition-colors py-1">Home</a>
+        <a href="index.html#programs" class="font-label-lg text-sm font-semibold text-tertiary hover:text-on-surface transition-colors py-1">Programs</a>
+        <a href="activities.html" class="font-label-lg text-sm font-semibold text-tertiary hover:text-on-surface transition-colors py-1">Activities &amp; Gallery</a>
+        <a href="tour.html" aria-current="page" class="font-label-lg text-sm text-primary-container font-bold py-1 border-b-2 border-primary-container">3D Gym Tour</a>
+        <a href="index.html#membership" class="font-label-lg text-sm font-semibold text-tertiary hover:text-on-surface transition-colors py-1">Membership</a>
+        <a href="index.html#visit" class="font-label-lg text-sm font-semibold text-tertiary hover:text-on-surface transition-colors py-1">Visit</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="index.html#visit" class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 rounded-lg bg-primary-container text-on-primary text-sm font-semibold hover:bg-primary transition-colors shadow-sm">
+          Book Free Trial
+        </a>
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-lg border border-surface-variant bg-surface-container-lowest text-on-surface">
+          <span class="material-symbols-outlined text-2xl">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden border-t border-surface-variant bg-surface-container-lowest px-4 py-4 space-y-2 shadow-md">
+      <a href="index.html" class="block px-3 py-2.5 rounded-lg text-on-surface hover:bg-surface-container-low text-sm font-semibold">Home</a>
+      <a href="activities.html" class="block px-3 py-2.5 rounded-lg text-on-surface hover:bg-surface-container-low text-sm font-semibold">Activities &amp; Gallery</a>
+      <a href="tour.html" aria-current="page" class="block px-3 py-2.5 rounded-lg bg-primary-fixed/40 text-primary text-sm font-bold">3D Gym Tour</a>
+      <a href="index.html#visit" class="block px-3 py-2.5 rounded-lg text-on-surface hover:bg-surface-container-low text-sm font-semibold">Visit</a>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 py-8 space-y-6">
+    <!-- Header & Camera Presets -->
+    <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4">
+      <div>
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary-fixed text-primary text-xs font-bold uppercase tracking-wider mb-2">
+          <span class="material-symbols-outlined text-sm">view_in_ar</span>
+          Interactive 30m × 25m Floor Plan
+        </span>
+        <h1 class="font-headline-md text-3xl sm:text-4xl font-bold tracking-tight text-on-surface">
+          Explore TFA Kalwar Road in 3D
+        </h1>
+        <p class="text-tertiary text-sm mt-1">
+          Drag to orbit, scroll to zoom, right-click to pan, or click any equipment piece to inspect.
+        </p>
+      </div>
+
+      <div class="flex flex-wrap gap-2">
+        <button id="fp-btn" class="px-3.5 py-2 rounded-lg text-xs font-bold bg-emerald-600 text-white hover:bg-emerald-500 shadow-sm flex items-center gap-1.5">
+          <span class="material-symbols-outlined text-sm">directions_walk</span>
+          First-Person Walk
+        </button>
+        <button data-cam="overview" class="cam-btn px-3.5 py-2 rounded-lg text-xs font-semibold bg-primary-container text-on-primary shadow-sm">3D Overview</button>
+        <button data-cam="top" class="cam-btn px-3.5 py-2 rounded-lg text-xs font-semibold bg-surface-container-lowest border border-surface-variant hover:bg-surface-container">2D Top-Down</button>
+        <button data-cam="cardio" class="cam-btn px-3.5 py-2 rounded-lg text-xs font-semibold bg-surface-container-lowest border border-surface-variant hover:bg-surface-container">Cardio Row</button>
+        <button data-cam="turf" class="cam-btn px-3.5 py-2 rounded-lg text-xs font-semibold bg-surface-container-lowest border border-surface-variant hover:bg-surface-container">Functional Turf</button>
+        <button data-cam="studio" class="cam-btn px-3.5 py-2 rounded-lg text-xs font-semibold bg-surface-container-lowest border border-surface-variant hover:bg-surface-container">Group Studio</button>
+        <button id="toggle-json-btn" class="px-3.5 py-2 rounded-lg text-xs font-semibold bg-on-surface text-white hover:opacity-90">Sync Layout JSON</button>
+      </div>
+    </div>
+
+    <!-- 3D Viewport -->
+    <div class="relative rounded-2xl overflow-hidden border border-surface-variant bg-[#181d26] shadow-lg" style="height: 68vh; min-height: 460px;">
+      <div id="canvas-wrap" class="w-full h-full"></div>
+
+      <!-- Selected Item Badge -->
+      <div id="hud-info" class="absolute bottom-4 left-4 bg-black/75 backdrop-blur-md text-white px-4 py-2.5 rounded-xl text-xs border border-white/10 max-w-xs">
+        <div class="font-bold text-sm" id="hud-title">TFA 30m × 25m Gym</div>
+        <div class="text-white/75 mt-0.5" id="hud-sub">Click any machine, turf, or studio zone for details.</div>
+      </div>
+
+      <!-- First-Person Crosshair & Controls Hint -->
+      <div id="fp-crosshair" class="hidden pointer-events-none absolute inset-0 flex items-center justify-center">
+        <div class="w-3 h-3 rounded-full border-2 border-white/90 bg-primary-container/60 shadow"></div>
+      </div>
+      <div id="fp-hint" class="hidden absolute top-4 left-4 bg-black/75 backdrop-blur-md text-white px-3.5 py-2 rounded-xl text-xs border border-white/10">
+        <span class="font-bold text-emerald-400">First-Person Mode:</span> Move with <b>W A S D</b> or <b>Arrow Keys</b> · <b>Shift</b> to sprint · Mouse to look · <b>ESC</b> to exit
+      </div>
+
+      <!-- Legend -->
+      <div class="hidden sm:flex absolute top-4 right-4 bg-black/65 backdrop-blur-md text-white px-3.5 py-2 rounded-xl text-[11px] gap-4 border border-white/10">
+        <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-sm bg-[#2d8a4e]"></span> Turf</span>
+        <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-sm bg-[#d8cfa8]"></span> Studio</span>
+        <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-sm bg-[#7ec8e3]"></span> Glass / Mirrors</span>
+      </div>
+    </div>
+
+    <!-- Optional JSON Sync Drawer -->
+    <div id="json-drawer" class="hidden rounded-2xl bg-surface-container-lowest border border-surface-variant p-5 space-y-3 shadow-sm">
+      <div class="flex items-center justify-between">
+        <div>
+          <h2 class="font-headline-sm text-base font-bold">Sync Custom 3DGymPlanner JSON</h2>
+          <p class="text-xs text-tertiary">Paste JSON from the Antigravity Bridge extension to preview updates live here (or replace <code>gym-layout.json</code> to save permanently).</p>
+        </div>
+        <button id="apply-json-btn" class="px-4 py-2 rounded-lg bg-primary-container text-on-primary text-xs font-bold hover:bg-primary">Load in 3D</button>
+      </div>
+      <textarea id="json-textarea" rows="8" class="w-full rounded-xl border-surface-variant bg-surface-container-low font-mono text-xs p-3" spellcheck="false"></textarea>
+    </div>
+  </main>
+
+  <script>
+    const menuBtn = document.getElementById("mobile-menu-btn");
+    const mobileMenu = document.getElementById("mobile-menu");
+    menuBtn?.addEventListener("click", () => mobileMenu.classList.toggle("hidden"));
+  </script>
+
+  <script type="module">
+    import * as THREE from "https://esm.sh/three@0.170.0";
+    import { OrbitControls } from "https://esm.sh/three@0.170.0/examples/jsm/controls/OrbitControls.js";
+    import { PointerLockControls } from "https://esm.sh/three@0.170.0/examples/jsm/controls/PointerLockControls.js";
+    import { Reflector } from "https://esm.sh/three@0.170.0/examples/jsm/objects/Reflector.js";
+    import { RoomEnvironment } from "https://esm.sh/three@0.170.0/examples/jsm/environments/RoomEnvironment.js";
+
+    const wrap = document.getElementById("canvas-wrap");
+    const hudTitle = document.getElementById("hud-title");
+    const hudSub = document.getElementById("hud-sub");
+    const jsonDrawer = document.getElementById("json-drawer");
+    const jsonTextarea = document.getElementById("json-textarea");
+    const fpBtn = document.getElementById("fp-btn");
+    const fpCrosshair = document.getElementById("fp-crosshair");
+    const fpHint = document.getElementById("fp-hint");
+
+    const scene = new THREE.Scene();
+    scene.background = new THREE.Color(0xeef1f5);
+
+    const camera = new THREE.PerspectiveCamera(65, wrap.clientWidth / wrap.clientHeight, 0.1, 200);
+    camera.position.set(16, 17, 21);
+
+    const renderer = new THREE.WebGLRenderer({ antialias: true });
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    renderer.setSize(wrap.clientWidth, wrap.clientHeight);
+    renderer.shadowMap.enabled = true;
+    renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 1.05;
+    wrap.appendChild(renderer.domElement);
+
+    const pmrem = new THREE.PMREMGenerator(renderer);
+    scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+    scene.environmentIntensity = 0.65;
+
+    const controls = new OrbitControls(camera, renderer.domElement);
+    controls.enableDamping = true;
+    controls.maxPolarAngle = Math.PI / 2 - 0.03;
+    controls.target.set(0, 0.5, 0);
+
+    const fpControls = new PointerLockControls(camera, document.body);
+    let isFirstPerson = false;
+    let roomBounds = { halfW: 14.4, halfD: 11.9 };
+    const keys = { f: false, b: false, l: false, r: false, sprint: false };
+
+    let ceilingMesh = null;
+    let frontWallMesh = null;
+    let rightWallMesh = null;
+
+    fpBtn.addEventListener("click", () => {
+      camera.position.set(-2.5, 1.68, 2.5);
+      camera.lookAt(-10, 1.68, -2);
+      fpControls.lock();
+    });
+
+    fpControls.addEventListener("lock", () => {
+      isFirstPerson = true;
+      controls.enabled = false;
+      camera.fov = 82;
+      camera.updateProjectionMatrix();
+      if (ceilingMesh) ceilingMesh.visible = true;
+      if (frontWallMesh) frontWallMesh.scale.y = 1;
+      if (rightWallMesh) rightWallMesh.scale.y = 1;
+      fpCrosshair.classList.remove("hidden");
+      fpHint.classList.remove("hidden");
+    });
+
+    fpControls.addEventListener("unlock", () => {
+      isFirstPerson = false;
+      controls.enabled = true;
+      camera.fov = 55;
+      camera.updateProjectionMatrix();
+      if (ceilingMesh) ceilingMesh.visible = false;
+      if (frontWallMesh) frontWallMesh.scale.y = 0.35;
+      if (rightWallMesh) rightWallMesh.scale.y = 0.45;
+      fpCrosshair.classList.add("hidden");
+      fpHint.classList.add("hidden");
+      controls.target.set(
+        camera.position.x - Math.sin(camera.rotation.y) * 4,
+        1.0,
+        camera.position.z - Math.cos(camera.rotation.y) * 4
+      );
+      controls.update();
+    });
+
+    window.addEventListener("keydown", (e) => {
+      if (e.code === "KeyW" || e.code === "ArrowUp") keys.f = true;
+      if (e.code === "KeyS" || e.code === "ArrowDown") keys.b = true;
+      if (e.code === "KeyA" || e.code === "ArrowLeft") keys.l = true;
+      if (e.code === "KeyD" || e.code === "ArrowRight") keys.r = true;
+      if (e.code === "ShiftLeft" || e.code === "ShiftRight") keys.sprint = true;
+    });
+    window.addEventListener("keyup", (e) => {
+      if (e.code === "KeyW" || e.code === "ArrowUp") keys.f = false;
+      if (e.code === "KeyS" || e.code === "ArrowDown") keys.b = false;
+      if (e.code === "KeyA" || e.code === "ArrowLeft") keys.l = false;
+      if (e.code === "KeyD" || e.code === "ArrowRight") keys.r = false;
+      if (e.code === "ShiftLeft" || e.code === "ShiftRight") keys.sprint = false;
+    });
+
+    // Lighting — balanced indoor contrast
+    scene.add(new THREE.HemisphereLight(0xffffff, 0x22262c, 0.72));
+    const dirLight = new THREE.DirectionalLight(0xfffaf0, 0.85);
+    dirLight.position.set(-10, 14, 8);
+    dirLight.castShadow = true;
+    dirLight.shadow.mapSize.set(2048, 2048);
+    dirLight.shadow.camera.left = -20;
+    dirLight.shadow.camera.right = 20;
+    dirLight.shadow.camera.top = 18;
+    dirLight.shadow.camera.bottom = -18;
+    scene.add(dirLight);
+
+    for (const [lx, lz] of [[-8, -5], [0, 0], [-8, 5], [8, -5]]) {
+      const pt = new THREE.PointLight(0xffffff, 7, 22, 1.6);
+      pt.position.set(lx, 3.2, lz);
+      scene.add(pt);
+    }
+
+    function makeFloorTexture(type) {
+      const c = document.createElement("canvas");
+      c.width = 256;
+      c.height = 256;
+      const ctx = c.getContext("2d");
+      if (type === "RubberMat") {
+        ctx.fillStyle = "#1a1d22";
+        ctx.fillRect(0, 0, 256, 256);
+        for (let i = 0; i < 1800; i++) {
+          ctx.fillStyle = Math.random() > 0.5 ? "rgba(255,255,255,0.045)" : "rgba(0,0,0,0.28)";
+          ctx.fillRect(Math.random() * 256, Math.random() * 256, 2, 2);
+        }
+      } else if (type === "Turf") {
+        ctx.fillStyle = "#2b6429";
+        ctx.fillRect(0, 0, 256, 256);
+        for (let i = 0; i < 2400; i++) {
+          ctx.fillStyle = Math.random() > 0.5 ? "rgba(95,180,75,0.18)" : "rgba(15,45,15,0.24)";
+          ctx.fillRect(Math.random() * 256, Math.random() * 256, 2, 3);
+        }
+      } else {
+        ctx.fillStyle = "#dfd6b8";
+        ctx.fillRect(0, 0, 256, 256);
+        ctx.strokeStyle = "#b8ae8e";
+        ctx.lineWidth = 4;
+        ctx.strokeRect(2, 2, 252, 252);
+      }
+      const tex = new THREE.CanvasTexture(c);
+      tex.wrapS = THREE.RepeatWrapping;
+      tex.wrapT = THREE.RepeatWrapping;
+      tex.repeat.set(14, 14);
+      return tex;
+    }
+
+    const gymGroup = new THREE.Group();
+    scene.add(gymGroup);
+    const interactiveMeshes = [];
+
+    function tagMesh(obj, title, subtitle) {
+      obj.userData = { title, subtitle };
+      obj.traverse((c) => {
+        if (c.isMesh) {
+          c.castShadow = true;
+          c.receiveShadow = true;
+          c.userData = { title, subtitle };
+          interactiveMeshes.push(c);
+        }
+      });
+    }
+
+    function makeBox(w, h, d, color, metalness = 0.25, roughness = 0.6) {
+      return new THREE.Mesh(
+        new THREE.BoxGeometry(w, h, d),
+        new THREE.MeshStandardMaterial({ color, metalness, roughness })
+      );
+    }
+
+    function makeTube(p1, p2, radius, mat) {
+      const a = new THREE.Vector3(...p1);
+      const b = new THREE.Vector3(...p2);
+      const len = a.distanceTo(b);
+      const mesh = new THREE.Mesh(new THREE.CylinderGeometry(radius, radius, len, 12), mat);
+      mesh.position.copy(a).add(b).multiplyScalar(0.5);
+      mesh.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), b.clone().sub(a).normalize());
+      return mesh;
+    }
+
+    function buildEquipmentMesh(item) {
+      const g = new THREE.Group();
+      const steelMat = new THREE.MeshStandardMaterial({ color: 0x1a1d22, metalness: 0.55, roughness: 0.35 });
+      const matteMat = new THREE.MeshStandardMaterial({ color: 0x121418, metalness: 0.15, roughness: 0.75 });
+      const chromeMat = new THREE.MeshStandardMaterial({ color: 0xd0d6df, metalness: 0.85, roughness: 0.2 });
+      const accentMat = new THREE.MeshStandardMaterial({ color: 0xdc2626, metalness: 0.3, roughness: 0.4 });
+      const screenMat = new THREE.MeshStandardMaterial({ color: 0x0f172a, emissive: 0x1e293b, roughness: 0.15 });
+
+      switch (item.type) {
+        case "Treadmill":
+        case "REPCurvedTreadmill": {
+          const isCurved = item.type === "REPCurvedTreadmill";
+          const frame = new THREE.Mesh(new THREE.BoxGeometry(0.88, 0.14, 1.95), steelMat);
+          frame.position.set(0, 0.09, 0);
+          const belt = new THREE.Mesh(new THREE.BoxGeometry(0.66, 0.03, 1.65), matteMat);
+          belt.position.set(0, 0.165, 0.08);
+          const railL = new THREE.Mesh(new THREE.BoxGeometry(0.09, 0.04, 1.7), chromeMat);
+          railL.position.set(-0.39, 0.165, 0.06);
+          const railR = railL.clone();
+          railR.position.x = 0.39;
+
+          const postL = makeTube([-0.38, 0.14, -0.78], [-0.36, 1.24, -0.68], 0.035, steelMat);
+          const postR = makeTube([0.38, 0.14, -0.78], [0.36, 1.24, -0.68], 0.035, steelMat);
+          const armL = makeTube([-0.36, 1.05, -0.68], [-0.36, 0.92, -0.15], 0.024, steelMat);
+          const armR = makeTube([0.36, 1.05, -0.68], [0.36, 0.92, -0.15], 0.024, steelMat);
+
+          const consoleBody = new THREE.Mesh(new THREE.BoxGeometry(0.76, 0.28, 0.1), steelMat);
+          consoleBody.position.set(0, 1.26, -0.68);
+          consoleBody.rotation.x = -0.45;
+          const screen = new THREE.Mesh(new THREE.BoxGeometry(0.56, 0.19, 0.02), screenMat);
+          screen.position.set(0, 1.27, -0.63);
+          screen.rotation.x = -0.45;
+
+          if (isCurved) {
+            const trim = new THREE.Mesh(new THREE.BoxGeometry(0.89, 0.04, 1.96), accentMat);
+            trim.position.set(0, 0.06, 0);
+            g.add(trim);
+          }
+          g.add(frame, belt, railL, railR, postL, postR, armL, armR, consoleBody, screen);
+          break;
+        }
+        case "SpinBike":
+        case "AssaultBike": {
+          const isAssault = item.type === "AssaultBike";
+          const footF = makeTube([-0.26, 0.03, -0.48], [0.26, 0.03, -0.48], 0.026, steelMat);
+          const footB = makeTube([-0.26, 0.03, 0.48], [0.26, 0.03, 0.48], 0.026, steelMat);
+          const spine = makeTube([0, 0.05, -0.48], [0, 0.05, 0.48], 0.028, steelMat);
+
+          // Angled A-frame
+          const diagF = makeTube([0, 0.06, -0.34], [0, 0.72, -0.16], 0.026, steelMat);
+          const diagB = makeTube([0, 0.35, -0.05], [0, 0.78, 0.32], 0.026, steelMat);
+          const topTube = makeTube([0, 0.7, -0.16], [0, 0.52, 0.25], 0.024, steelMat);
+
+          // Flywheel / Fan
+          const wheel = new THREE.Mesh(
+            new THREE.CylinderGeometry(isAssault ? 0.28 : 0.23, isAssault ? 0.28 : 0.23, 0.055, 28),
+            isAssault ? matteMat : chromeMat
+          );
+          wheel.rotation.z = Math.PI / 2;
+          wheel.position.set(0, 0.36, -0.36);
+
+          const hub = new THREE.Mesh(new THREE.CylinderGeometry(0.08, 0.08, 0.08, 16), steelMat);
+          hub.rotation.z = Math.PI / 2;
+          hub.position.set(0, 0.36, -0.36);
+
+          // Crank & Pedals
+          const bb = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.06, 0.14, 16), steelMat);
+          bb.rotation.z = Math.PI / 2;
+          bb.position.set(0, 0.32, 0.05);
+          const pedalL = makeBox(0.09, 0.02, 0.11, matteMat.color);
+          pedalL.position.set(-0.11, 0.22, 0.05);
+          const pedalR = pedalL.clone();
+          pedalR.position.set(0.11, 0.42, 0.05);
+
+          // Seat post + saddle
+          const seatPost = makeTube([0, 0.55, 0.28], [0, 0.88, 0.34], 0.018, chromeMat);
+          const seat = new THREE.Mesh(new THREE.BoxGeometry(0.16, 0.05, 0.25), matteMat);
+          seat.position.set(0, 0.9, 0.34);
+
+          // Handlebar stem + bullhorns
+          const stem = makeTube([0, 0.72, -0.16], [0, 1.0, -0.22], 0.018, chromeMat);
+          const barCross = makeTube([-0.22, 1.0, -0.22], [0.22, 1.0, -0.22], 0.016, steelMat);
+          const hornL = makeTube([-0.22, 1.0, -0.22], [-0.22, 1.05, -0.34], 0.016, matteMat);
+          const hornR = makeTube([0.22, 1.0, -0.22], [0.22, 1.05, -0.34], 0.016, matteMat);
+          const miniDisplay = new THREE.Mesh(new THREE.BoxGeometry(0.12, 0.08, 0.02), screenMat);
+          miniDisplay.position.set(0, 1.04, -0.24);
+          miniDisplay.rotation.x = -0.5;
+
+          g.add(footF, footB, spine, diagF, diagB, topTube, wheel, hub, bb, pedalL, pedalR, seatPost, seat, stem, barCross, hornL, hornR, miniDisplay);
+          break;
+        }
+        case "Elliptical": {
+          const base = new THREE.Mesh(new THREE.BoxGeometry(0.68, 0.1, 1.65), steelMat);
+          base.position.set(0, 0.05, 0);
+          const mast = makeTube([0, 0.1, -0.62], [0, 1.48, -0.56], 0.045, steelMat);
+          const wheel = new THREE.Mesh(new THREE.CylinderGeometry(0.26, 0.26, 0.16, 24), steelMat);
+          wheel.rotation.z = Math.PI / 2;
+          wheel.position.set(0, 0.34, -0.52);
+          const armL = makeTube([-0.28, 0.25, 0.45], [-0.32, 1.38, -0.45], 0.02, chromeMat);
+          const armR = makeTube([0.28, 0.25, 0.1], [0.32, 1.38, -0.58], 0.02, chromeMat);
+          const consoleM = new THREE.Mesh(new THREE.BoxGeometry(0.42, 0.24, 0.08), screenMat);
+          consoleM.position.set(0, 1.5, -0.56);
+          consoleM.rotation.x = -0.35;
+          g.add(base, mast, wheel, armL, armR, consoleM);
+          break;
+        }
+        case "RogueEchoSki": {
+          const base = new THREE.Mesh(new THREE.BoxGeometry(0.62, 0.07, 1.25), steelMat);
+          base.position.set(0, 0.035, 0);
+          const towerL = makeTube([-0.16, 0.07, -0.42], [-0.16, 2.08, -0.42], 0.035, steelMat);
+          const towerR = makeTube([0.16, 0.07, -0.42], [0.16, 2.08, -0.42], 0.035, steelMat);
+          const topArch = makeTube([-0.24, 2.08, -0.42], [0.24, 2.08, -0.2], 0.03, steelMat);
+          const fan = new THREE.Mesh(new THREE.CylinderGeometry(0.24, 0.24, 0.16, 24), steelMat);
+          fan.rotation.x = Math.PI / 2;
+          fan.position.set(0, 0.44, -0.3);
+          const monitor = new THREE.Mesh(new THREE.BoxGeometry(0.2, 0.14, 0.04), screenMat);
+          monitor.position.set(0, 1.35, -0.38);
+          g.add(base, towerL, towerR, topArch, fan, monitor);
+          break;
+        }
+        case "RogueEchoRower": {
+          const rail = new THREE.Mesh(new THREE.BoxGeometry(0.14, 0.09, 2.15), chromeMat);
+          rail.position.set(0, 0.3, 0.12);
+          const legF = makeTube([-0.24, 0, -0.82], [0.24, 0, -0.82], 0.025, steelMat);
+          const legB = makeTube([-0.22, 0, 1.1], [0.22, 0, 1.1], 0.025, steelMat);
+          const fan = new THREE.Mesh(new THREE.CylinderGeometry(0.26, 0.26, 0.18, 24), steelMat);
+          fan.rotation.z = Math.PI / 2;
+          fan.position.set(0, 0.38, -0.82);
+          const seat = new THREE.Mesh(new THREE.BoxGeometry(0.3, 0.07, 0.26), matteMat);
+          seat.position.set(0, 0.39, 0.2);
+          const monArm = makeTube([0, 0.38, -0.75], [0, 0.82, -0.62], 0.02, steelMat);
+          const monitor = new THREE.Mesh(new THREE.BoxGeometry(0.18, 0.14, 0.03), screenMat);
+          monitor.position.set(0, 0.84, -0.62);
+          g.add(rail, legF, legB, fan, seat, monArm, monitor);
+          break;
+        }
+        case "REPStandardDumbbellRack3Tier": {
+          const wR = item.w || 1.9;
+          const hR = item.h || 1.05;
+          const dR = item.d || 0.72;
+          // Side A-frame uprights
+          for (const sx of [-wR / 2 + 0.04, 0, wR / 2 - 0.04]) {
+            g.add(makeTube([sx, 0, -dR / 2], [sx, hR, -dR / 4], 0.028, steelMat));
+            g.add(makeTube([sx, 0, dR / 2], [sx, hR, -dR / 4], 0.028, steelMat));
+          }
+          // 3 Tiers + individual dumbbells
+          for (let tier = 0; tier < 3; tier++) {
+            const ty = 0.26 + tier * 0.32;
+            const tz = 0.22 - tier * 0.2;
+            const shelf = new THREE.Mesh(new THREE.BoxGeometry(wR, 0.03, 0.22), steelMat);
+            shelf.position.set(0, ty, tz);
+            shelf.rotation.x = 0.22;
+            g.add(shelf);
+            for (let dx = -wR / 2 + 0.16; dx <= wR / 2 - 0.16; dx += 0.26) {
+              const sz = 0.055 + (2 - tier) * 0.012;
+              const h1 = new THREE.Mesh(new THREE.CylinderGeometry(sz, sz, 0.06, 6), matteMat);
+              h1.rotation.x = Math.PI / 2;
+              h1.position.set(dx, ty + 0.07, tz - 0.08);
+              const h2 = h1.clone();
+              h2.position.z = tz + 0.08;
+              const bar = new THREE.Mesh(new THREE.CylinderGeometry(0.015, 0.015, 0.16, 8), chromeMat);
+              bar.rotation.x = Math.PI / 2;
+              bar.position.set(dx, ty + 0.07, tz);
+              g.add(h1, h2, bar);
+            }
+          }
+          break;
+        }
+        case "PlyoBox": {
+          const bw = item.w || 0.6;
+          const bh = item.h || 0.5;
+          const bd = item.d || 0.75;
+          const box = new THREE.Mesh(new THREE.BoxGeometry(bw, bh, bd), matteMat);
+          box.position.set(0, bh / 2, 0);
+          const stripe = new THREE.Mesh(
+            new THREE.BoxGeometry(bw + 0.005, 0.03, 0.12),
+            new THREE.MeshStandardMaterial({ color: 0x4ade80, roughness: 0.5 })
+          );
+          stripe.position.set(0, bh - 0.01, 0);
+          g.add(box, stripe);
+          break;
+        }
+        case "StabilityBall1": {
+          const ball = new THREE.Mesh(
+            new THREE.SphereGeometry(0.45, 28, 28),
+            new THREE.MeshStandardMaterial({ color: 0x22252a, roughness: 0.35, metalness: 0.1 })
+          );
+          ball.position.set(0, 0.45, 0);
+          g.add(ball);
+          break;
+        }
+        case "BattleRopes": {
+          const ropeMat = new THREE.MeshStandardMaterial({ color: 0x9c7a4c, roughness: 0.9 });
+          for (let i = 0; i < 4; i++) {
+            const coil = new THREE.Mesh(new THREE.TorusGeometry(0.32 - i * 0.04, 0.028, 10, 28), ropeMat);
+            coil.rotation.x = Math.PI / 2;
+            coil.position.set(0, 0.03 + i * 0.025, 0);
+            g.add(coil);
+          }
+          break;
+        }
+        default: {
+          const fallback = new THREE.Mesh(new THREE.BoxGeometry(item.w || 1.0, item.h || 1.2, item.d || 1.0), steelMat);
+          fallback.position.set(0, (item.h || 1.2) / 2, 0);
+          g.add(fallback);
+        }
+      }
+
+      g.position.set(item.position[0], item.position[1] || 0, item.position[2]);
+      g.rotation.y = item.rotationY || 0;
+      tagMesh(g, item.type, `Position: (${item.position[0].toFixed(1)}m, ${item.position[2].toFixed(1)}m)`);
+      return g;
+    }
+
+    function renderLayout(layout) {
+      while (gymGroup.children.length) gymGroup.remove(gymGroup.children[0]);
+      interactiveMeshes.length = 0;
+
+      const { w, d, h } = layout.roomDims || { w: 30, d: 25, h: 3.5 };
+      roomBounds = { halfW: w / 2 - 0.6, halfD: d / 2 - 0.6 };
+      const wallColor = layout.wallCustomHex || "#2f3b4f";
+
+      // Floorings with procedural textures
+      (layout.floorings || []).forEach((f, idx) => {
+        const tex = makeFloorTexture(f.materialType);
+        const mesh = new THREE.Mesh(
+          new THREE.BoxGeometry(f.w, 0.04, f.d),
+          new THREE.MeshStandardMaterial({ map: tex, roughness: 0.82 })
+        );
+        mesh.position.set(f.x || 0, idx * 0.012, f.z || 0);
+        mesh.receiveShadow = true;
+        tagMesh(mesh, `${f.materialType} Zone`, `${f.w.toFixed(1)}m × ${f.d.toFixed(1)}m`);
+        gymGroup.add(mesh);
+      });
+
+      // Outer Walls & Ceiling (full enclosed room in Walk Mode, cutaway in Orbit Mode)
+      const wallMat = new THREE.MeshStandardMaterial({ color: 0xf1f3f5, roughness: 0.85 });
+      const backW = new THREE.Mesh(new THREE.BoxGeometry(w, h, 0.2), wallMat);
+      backW.position.set(0, h / 2, -d / 2);
+      const leftW = new THREE.Mesh(new THREE.BoxGeometry(0.2, h, d), wallMat);
+      leftW.position.set(-w / 2, h / 2, 0);
+
+      rightWallMesh = new THREE.Mesh(new THREE.BoxGeometry(0.2, h, d), wallMat);
+      rightWallMesh.position.set(w / 2, h / 2, 0);
+      rightWallMesh.scale.y = isFirstPerson ? 1 : 0.45;
+
+      frontWallMesh = new THREE.Mesh(new THREE.BoxGeometry(w, h, 0.2), wallMat);
+      frontWallMesh.position.set(0, h / 2, d / 2);
+      frontWallMesh.scale.y = isFirstPerson ? 1 : 0.35;
+
+      ceilingMesh = new THREE.Mesh(
+        new THREE.BoxGeometry(w, 0.12, d),
+        new THREE.MeshStandardMaterial({ color: 0xe9ecef, roughness: 0.9 })
+      );
+      ceilingMesh.position.set(0, h + 0.06, 0);
+      ceilingMesh.visible = isFirstPerson;
+
+      gymGroup.add(backW, leftW, rightWallMesh, frontWallMesh, ceilingMesh);
+
+      // Partitions
+      (layout.partitions || []).forEach((p) => {
+        const dx = p.x2 - p.x1;
+        const dz = p.z2 - p.z1;
+        const len = Math.hypot(dx, dz);
+        const part = new THREE.Mesh(
+          new THREE.BoxGeometry(len, h * 0.85, 0.16),
+          new THREE.MeshStandardMaterial({ color: 0xe5e7eb, roughness: 0.7 })
+        );
+        part.position.set((p.x1 + p.x2) / 2, (h * 0.85) / 2, (p.z1 + p.z2) / 2);
+        part.rotation.y = -Math.atan2(dz, dx);
+        tagMesh(part, `Partition Wall #${p.id}`, `${len.toFixed(1)}m span`);
+        gymGroup.add(part);
+      });
+
+      // Pillars with base/top architectural trim
+      (layout.obstacles || []).forEach((o) => {
+        const pw = (o.hw || 0.4) * 2;
+        const pd = (o.hd || 0.4) * 2;
+        const pilGroup = new THREE.Group();
+        const shaft = makeBox(pw, h, pd, 0xe5e7eb, 0.05, 0.75);
+        shaft.position.set(0, h / 2, 0);
+        const baseTrim = makeBox(pw + 0.08, 0.12, pd + 0.08, 0xd1d5db, 0.05, 0.75);
+        baseTrim.position.set(0, 0.06, 0);
+        const topTrim = makeBox(pw + 0.08, 0.12, pd + 0.08, 0xd1d5db, 0.05, 0.75);
+        topTrim.position.set(0, h - 0.06, 0);
+        pilGroup.add(shaft, baseTrim, topTrim);
+        pilGroup.position.set(o.position[0], 0, o.position[2]);
+        tagMesh(pilGroup, "Structural Pillar", `(${o.position[0].toFixed(1)}m, ${o.position[2].toFixed(1)}m)`);
+        gymGroup.add(pilGroup);
+      });
+
+      // Wall Items (Real Reflective Mirrors, Doors, Logo)
+      (layout.wallItems || []).forEach((wi) => {
+        let mesh;
+        const yPos = (wi.y || 0) + (wi.h || 2.2) / 2;
+
+        if (wi.type === "Mirror") {
+          mesh = new Reflector(new THREE.PlaneGeometry(wi.w || 4, wi.h || 2.2), {
+            clipBias: 0.003,
+            textureWidth: 512,
+            textureHeight: 512,
+            color: 0xc8d2dc
+          });
+        } else {
+          const isLogo = wi.type === "GymLogo";
+          const mat = new THREE.MeshStandardMaterial({
+            color: isLogo ? 0xdc2626 : 0x93c5fd,
+            transparent: !isLogo,
+            opacity: isLogo ? 0.95 : 0.45,
+            roughness: 0.2
+          });
+          mesh = new THREE.Mesh(new THREE.BoxGeometry(wi.w || 1.5, wi.h || 2.2, 0.08), mat);
+        }
+
+        if (wi.wall === "left") {
+          mesh.position.set(-w / 2 + 0.14, yPos, wi.along || 0);
+          mesh.rotation.y = Math.PI / 2;
+        } else if (wi.wall === "right") {
+          mesh.position.set(w / 2 - 0.14, yPos, wi.along || 0);
+          mesh.rotation.y = -Math.PI / 2;
+        } else if (wi.wall === "back") {
+          mesh.position.set(wi.along || 0, yPos, -d / 2 + 0.14);
+        } else if (wi.wall === "front") {
+          mesh.position.set(wi.along || 0, yPos, d / 2 - 0.14);
+          mesh.rotation.y = Math.PI;
+        } else if (wi.wall === "p1" || wi.wall === "p2") {
+          const p = (layout.partitions || []).find((x) => `p${x.id}` === wi.wall);
+          if (p) {
+            const mx = (p.x1 + p.x2) / 2;
+            const mz = (p.z1 + p.z2) / 2;
+            mesh.position.set(mx - 0.1, yPos, mz + (wi.along || 0));
+            mesh.rotation.y = -Math.PI / 2;
+          }
+        }
+        tagMesh(mesh, wi.type, `Wall: ${wi.wall}`);
+        gymGroup.add(mesh);
+      });
+
+      // Equipment
+      (layout.placed || []).forEach((item) => {
+        gymGroup.add(buildEquipmentMesh(item));
+      });
+
+      // Tube LED ceiling fixtures (mounted flush to ceiling)
+      if (layout.lightPreset === "tube" && ceilingMesh) {
+        for (const z of [-7.5, -2.5, 2.5, 7.5]) {
+          for (const x of [-9, -2, 6]) {
+            const tube = new THREE.Mesh(
+              new THREE.BoxGeometry(2.2, 0.04, 0.14),
+              new THREE.MeshBasicMaterial({ color: 0xffffff })
+            );
+            tube.position.set(x, -0.08, z);
+            ceilingMesh.add(tube);
+          }
+        }
+      }
+    }
+
+    // Camera Presets
+    const presets = {
+      overview: { pos: [16, 17, 21], target: [0, 0.5, 0] },
+      top:      { pos: [0, 34, 0.01], target: [0, 0, 0] },
+      cardio:   { pos: [-5, 5.5, 6], target: [-12, 0.8, 0] },
+      turf:     { pos: [-5, 6, 14], target: [-3, 0.5, 6.5] },
+      studio:   { pos: [11, 8, 6], target: [10, 0.5, -7] }
+    };
+
+    document.querySelectorAll(".cam-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const p = presets[btn.dataset.cam];
+        if (!p) return;
+        camera.position.set(...p.pos);
+        controls.target.set(...p.target);
+        controls.update();
+      });
+    });
+
+    // Raycast click info
+    const raycaster = new THREE.Raycaster();
+    const pointer = new THREE.Vector2();
+    renderer.domElement.addEventListener("pointerdown", (e) => {
+      const rect = renderer.domElement.getBoundingClientRect();
+      pointer.x = ((e.clientX - rect.left) / rect.width) * 2 - 1;
+      pointer.y = -((e.clientY - rect.top) / rect.height) * 2 + 1;
+      raycaster.setFromCamera(pointer, camera);
+      const hits = raycaster.intersectObjects(interactiveMeshes, false);
+      if (hits.length) {
+        const { title, subtitle } = hits[0].object.userData;
+        hudTitle.textContent = title;
+        hudSub.textContent = subtitle;
+      }
+    });
+
+    // JSON Drawer
+    document.getElementById("toggle-json-btn").addEventListener("click", () => {
+      jsonDrawer.classList.toggle("hidden");
+    });
+    document.getElementById("apply-json-btn").addEventListener("click", () => {
+      try {
+        const parsed = JSON.parse(jsonTextarea.value);
+        renderLayout(parsed);
+        hudTitle.textContent = parsed.name || "Custom Layout Loaded";
+        hudSub.textContent = `${(parsed.placed || []).length} equipment items rendered.`;
+      } catch {
+        alert("Invalid JSON — please check syntax.");
+      }
+    });
+
+    // Load gym-layout.json
+    fetch("gym-layout.json")
+      .then((r) => r.json())
+      .then((data) => {
+        jsonTextarea.value = JSON.stringify(data, null, 2);
+        renderLayout(data);
+      })
+      .catch((err) => {
+        hudTitle.textContent = "Could not load gym-layout.json";
+        hudSub.textContent = "Serve this folder over HTTP (e.g. python3 -m http.server) or paste JSON in Sync Layout JSON.";
+        console.error(err);
+      });
+
+    window.addEventListener("resize", () => {
+      camera.aspect = wrap.clientWidth / wrap.clientHeight;
+      camera.updateProjectionMatrix();
+      renderer.setSize(wrap.clientWidth, wrap.clientHeight);
+    });
+
+    const clock = new THREE.Clock();
+    function animate() {
+      requestAnimationFrame(animate);
+      const dt = Math.min(clock.getDelta(), 0.1);
+
+      if (isFirstPerson) {
+        const speed = keys.sprint ? 7.5 : 4.2;
+        if (keys.f) fpControls.moveForward(speed * dt);
+        if (keys.b) fpControls.moveForward(-speed * dt);
+        if (keys.r) fpControls.moveRight(speed * dt);
+        if (keys.l) fpControls.moveRight(-speed * dt);
+
+        camera.position.x = Math.max(-roomBounds.halfW, Math.min(roomBounds.halfW, camera.position.x));
+        camera.position.z = Math.max(-roomBounds.halfD, Math.min(roomBounds.halfD, camera.position.z));
+        camera.position.y = 1.68;
+
+        // Live crosshair look-at inspection
+        raycaster.setFromCamera({ x: 0, y: 0 }, camera);
+        const hits = raycaster.intersectObjects(interactiveMeshes, false);
+        if (hits.length && hits[0].distance < 15) {
+          const { title, subtitle } = hits[0].object.userData;
+          hudTitle.textContent = title;
+          hudSub.textContent = subtitle;
+        }
+      } else {
+        controls.update();
+      }
+      renderer.render(scene, camera);
+    }
+    animate();
+  </script>
+</body>
+</html>

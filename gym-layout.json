@@ -1,0 +1,74 @@
+{
+  "name": "TFA Kalwar Road — 30m x 25m Gym Layout",
+  "useFeet": false,
+  "wallTheme": "custom",
+  "wallCustomHex": "#2f3b4f",
+  "lightPreset": "tube",
+  "fpHexLights": true,
+  "roomDims": { "d": 25, "h": 3.5, "w": 30 },
+  "placed": [
+    { "id": 2,  "type": "Treadmill", "position": [-13.1, 0, -6.0], "rotationY": 1.5707963267948966 },
+    { "id": 11, "type": "Treadmill", "position": [-13.1, 0, -3.0], "rotationY": 1.5707963267948966 },
+    { "id": 12, "type": "Treadmill", "position": [-13.1, 0,  0.0], "rotationY": 1.5707963267948966 },
+    { "id": 13, "type": "Treadmill", "position": [-13.1, 0,  3.0], "rotationY": 1.5707963267948966 },
+    { "id": 14, "type": "Treadmill", "position": [-13.1, 0,  6.0], "rotationY": 1.5707963267948966 },
+
+    { "id": 19, "type": "Elliptical", "position": [-12.881966248873788, 0, -7.8405192403984305], "rotationY": 1.5707963267948966 },
+
+    { "id": 22, "type": "SpinBike", "position": [-10.5, 0, -1.4], "rotationY": 0 },
+    { "id": 31, "type": "SpinBike", "position": [-8.8,  0, -1.4], "rotationY": 0, "w": 0.6091161381581729, "d": 1.24, "h": 1.32 },
+    { "id": 35, "type": "SpinBike", "position": [-7.1,  0, -1.4], "rotationY": 0, "w": 0.6091161381581729, "d": 1.24, "h": 1.32 },
+    { "id": 32, "type": "SpinBike", "position": [-5.4,  0, -1.4], "rotationY": 0 },
+    { "id": 33, "type": "SpinBike", "position": [-3.7,  0, -1.4], "rotationY": 0 },
+
+    { "id": 4,  "type": "RogueEchoSki",       "position": [3.2, 0, 4.6], "rotationY": 4.71238898038469 },
+    { "id": 18, "type": "REPCurvedTreadmill", "position": [3.2, 0, 7.2], "rotationY": 4.71238898038469 },
+    { "id": 5,  "type": "RogueEchoRower",     "position": [3.2, 0, 9.8], "rotationY": 4.71238898038469 },
+
+    { "id": 16, "type": "PlyoBox", "position": [-5.802064614213177, 0, 2.75], "rotationY": 0, "w": 0.607, "d": 0.91, "h": 0.505, "color": "#36383d" },
+    { "id": 17, "type": "PlyoBox", "position": [-4.43748976398264,  0, 2.8354541691635653], "rotationY": 0, "w": 0.465, "d": 0.697, "h": 0.387, "color": "#36383d" },
+
+    { "id": 28, "type": "BattleRopes", "position": [-1.5, 0, 6.5], "rotationY": 0 },
+    { "id": 29, "type": "StabilityBall1", "position": [-9.25, 0, 10.686381640671057], "rotationY": 0, "w": 1, "d": 1, "h": 1, "color": "#36383d" },
+    { "id": 30, "type": "REPStandardDumbbellRack3Tier", "position": [-1.75, 0, 11.940011944797284], "rotationY": 0, "w": 1.895, "d": 0.886, "h": 1.479, "color": "#36383d" }
+  ],
+  "obstacles": [
+    { "id": 1,    "type": "Pillar", "position": [-5.215336732437214,  0, 0.6657469986521951], "hw": 0.4, "hd": 0.4, "rotationY": 0 },
+    { "id": 2,    "type": "Pillar", "position": [1.4916040970088211,  0, 0.6690859876487245], "hw": 0.4, "hd": 0.4, "rotationY": 0 },
+    { "id": 1000, "type": "Pillar", "position": [-11.176538282572547, 0, 0.7398005798422611], "hw": 0.4, "hd": 0.4, "rotationY": 0 }
+  ],
+  "wallItems": [
+    { "id": 5001, "type": "Mirror",  "wall": "left",  "along": -4.170732209973956,  "y": 0,   "w": 14, "h": 2.4 },
+    { "id": 5002, "type": "GymLogo", "wall": "back",  "along": 10.2,                "y": 2,   "w": 3.5, "h": 1.1 },
+    { "id": 5003, "type": "Door",    "wall": "right", "along": -5.259893692412534,  "y": 0,   "w": 1.5, "h": 2.4 },
+    { "id": 5004, "type": "Mirror",  "wall": "left",  "along": 2.8292677900260443,  "y": 0,   "w": 14, "h": 2.4 },
+    { "id": 5005, "type": "Mirror",  "wall": "front", "along": -4.111148825612524,  "y": 1.1, "w": 18.365813429193288, "h": 2.0469553707237735, "view": "rect" },
+    { "id": 5006, "type": "Mirror",  "wall": "p2",    "along": 0.3423913219129453,  "y": 0.6101886642687533, "w": 10.287679365009996, "h": 2.589310867585008, "view": "rect" },
+    { "id": 5007, "type": "Door",    "wall": "p1",    "along": -1.5,                "y": 0,   "w": 1.5, "h": 2.4 }
+  ],
+  "partitions": [
+    { "id": 1, "x1": 5.5, "z1": -12.5, "x2": 5.5, "z2": -1.5 },
+    { "id": 2, "x1": 5.5, "z1": 1.5,   "x2": 5.5, "z2": 12.5 },
+    { "id": 3, "x1": 5.5, "z1": -1.5,  "x2": 15.0, "z2": -1.5 }
+  ],
+  "zones": [],
+  "floorings": [
+    { "id": 1, "materialType": "RubberMat", "x": 0, "z": 0, "w": 30, "d": 25 },
+    {
+      "id": 3,
+      "materialType": "Turf",
+      "builder": true,
+      "x": -5.32083980894926,
+      "z": 6.509429208355452,
+      "w": 13.172425597136085,
+      "d": 3.964572651353558,
+      "polygon": [
+        { "x": -11.907052607517302, "z": 8.491715534032231 },
+        { "x": -11.907052607517302, "z": 4.527142882678673 },
+        { "x": 1.2653729896187826,  "z": 4.527142882678673 },
+        { "x": 1.2653729896187826,  "z": 8.491715534032231 }
+      ]
+    },
+    { "id": 4, "materialType": "Tatami", "x": 10.25, "z": -7.0, "w": 9.0, "d": 10.5 }
+  ]
+}
